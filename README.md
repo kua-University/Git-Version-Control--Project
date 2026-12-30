@@ -19,10 +19,6 @@ for version control and source code management.
 Created as an individual software engineering lab project.
 ## Git Branching
 
-##Author
-- Hilina Tesfaye
-- Section B
-
 This section demonstrates Git branching.
 
 A feature branch allows developers to work
@@ -30,3 +26,7 @@ on new features without directly modifying
 the main branch.
 
 Branch created: feature-project-info
+
+## Author
+- Hilina Tesfaye
+- Section B
