@@ -17,3 +17,12 @@ for version control and source code management.
 
 ## Developer
 Created as an individual software engineering lab project.
+## Git Branching
+
+This section demonstrates Git branching.
+
+A feature branch allows developers to work
+on new features without directly modifying
+the main branch.
+
+Branch created: feature-project-info
