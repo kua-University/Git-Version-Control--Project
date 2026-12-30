@@ -10,3 +10,10 @@ for version control and source code management.
 - Track changes using commits.
 - Work with branches.
 - Use GitHub for remote repositories.
+## Tools Used
+- Git
+- GitHub
+- Visual Studio Code
+
+## Developer
+Created as an individual software engineering lab project.
