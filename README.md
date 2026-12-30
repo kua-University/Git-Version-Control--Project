@@ -1,0 +1,12 @@
+# Git Version Control Project
+
+## Project Description
+This project demonstrates how to use Git and GitHub
+for version control and source code management.
+
+## Objectives
+- Understand Git basics.
+- Create and manage repositories.
+- Track changes using commits.
+- Work with branches.
+- Use GitHub for remote repositories.
